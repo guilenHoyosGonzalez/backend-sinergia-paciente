@@ -12,13 +12,14 @@ return new class extends Migration {
      */
     public function up()
     {
-        Schema::create('bodegas', function (Blueprint $table) {
+        Schema::create('municipios', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('departamento_id')->constrained('departamentos')->onDelete('cascade');
             $table->string('nombre');
-            $table->string('direccion');
-            $table->integer('capacidad');
-            $table->timestamps();
+            $table->timestamps(); // <-- esto crea created_at y updated_at
+
         });
+
     }
 
     /**
@@ -28,6 +29,6 @@ return new class extends Migration {
      */
     public function down()
     {
-        Schema::dropIfExists('bodegas');
+        Schema::dropIfExists('municipios');
     }
 };

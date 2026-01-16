@@ -12,11 +12,13 @@ return new class extends Migration {
      */
     public function up()
     {
-        Schema::create('tipo_transportes', function (Blueprint $table) {
+        Schema::create('tipos_documento', function (Blueprint $table) {
             $table->id();
-            $table->string('tipo_transporte');
-            $table->timestamps();
+            $table->string('nombre');
+            $table->timestamps(); // <-- esto crea created_at y updated_at
+
         });
+
     }
 
     /**
@@ -26,6 +28,6 @@ return new class extends Migration {
      */
     public function down()
     {
-        Schema::dropIfExists('tipo_transportes');
+        Schema::dropIfExists('tipos_documento');
     }
 };

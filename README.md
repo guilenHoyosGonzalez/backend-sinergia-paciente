@@ -7,7 +7,11 @@ Precondiciones tener un servidor de PHP, tener composer, laravel PHP
 6.	Ubique la ruta donde dejo el proyecto cd “Ruta proyecto” de enter
 7.	Digite los comandos 
 a.	php artisan migrate:fresh digite “enter”
-b.	php artisan migrate digite “enter”
-c.	php artisan route:list ve las rutas digite “enter”
-d.	php artisan serve digite “enter”
+b.  php artisan migrate --seed
+c. 	php artisan config:clear  
+d. 	php artisan route:clear
+e.   php artisan cache:clear
+f.	php artisan migrate digite “enter”
+g.	php artisan route:list ve las rutas digite “enter”
+h.	php artisan serve digite “enter”
 

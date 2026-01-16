@@ -12,14 +12,13 @@ return new class extends Migration {
      */
     public function up()
     {
-        Schema::create('puertos', function (Blueprint $table) {
+        Schema::create('genero', function (Blueprint $table) {
             $table->id();
             $table->string('nombre');
-            $table->string('direccion');
-            $table->integer('capacidad_recepcion');
-            $table->foreignId('id_ubicacion')->constrained('ubicaciones');
-            $table->timestamps();
+             $table->timestamps(); // <-- esto crea created_at y updated_at
+
         });
+
     }
 
     /**
@@ -29,6 +28,6 @@ return new class extends Migration {
      */
     public function down()
     {
-        Schema::dropIfExists('puertos');
+        Schema::dropIfExists('genero');
     }
 };
