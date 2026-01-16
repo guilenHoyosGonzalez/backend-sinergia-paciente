@@ -39,7 +39,7 @@ class PacienteController extends Controller
     public function update(Request $request, $id)
     {
         $paciente = Paciente::findOrFail($id);
-
+ 
         $request->validate([
             'id' => 'required',
             'tipo_documento_id' => 'required',
